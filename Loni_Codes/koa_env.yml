@@ -1,0 +1,14 @@
+name: koa_prototype
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch=2.2.2
+  - torchvision
+  - torchaudio
+  - pillow
+  - numpy
+  - scikit-learn
+  - pandas

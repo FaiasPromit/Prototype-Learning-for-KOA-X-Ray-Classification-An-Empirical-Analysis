@@ -1,0 +1,5 @@
+train: knee_yolo_dataset/images
+val: knee_yolo_dataset/images
+
+nc: 1
+names: ["knee"]
